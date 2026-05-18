@@ -1,0 +1,2921 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style>
+    <style-rule element='worksheet'>
+      <format attr='font-weight' value='normal' />
+    </style-rule>
+    <style-rule element='title'>
+      <format attr='font-weight' value='bold' />
+      <format attr='font-size' value='12' />
+    </style-rule>
+    <style-rule element='dash-title'>
+      <format attr='font-weight' value='bold' />
+    </style-rule>
+    <style-rule element='tooltip'>
+      <format attr='font-weight' value='bold' />
+    </style-rule>
+    <style-rule element='all'>
+      <format attr='font-family' value='思源宋体 CN' />
+    </style-rule>
+  </style>
+  <datasources>
+    <datasource caption='overall_data' inline='true' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='overall_data' name='textscan.0l3rrfn0ilua0311t42y20sez2jv'>
+            <connection class='textclean' cleaning='yes' compat='no' csvFile='D:/jupyter_notebook/overall_data.csv' dataRefreshTime='' directory='D:/jupyter_notebook' filename='C:/Users/29494/AppData/Local/Temp/TableauTemp/0gxo7ga01ekv6x12cg0hm1i8lu3h/overall_data.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation all='true' name='overall_data.csv+' type='union'>
+          <columns character-set='UTF-8' header='yes' locale='zh_CN' separator=','>
+            <column datatype='string' name='指标' />
+            <column datatype='integer' name='数值' />
+            <column datatype='string' name='行为类型' />
+            <column datatype='integer' name='计数' />
+            <column datatype='real' name='占比' />
+            <column datatype='integer' name='hour' />
+            <column datatype='integer' name='active_users' />
+            <column datatype='integer' name='behavior_cnt' />
+            <column datatype='date' name='date' />
+            <column datatype='integer' name='dau' />
+            <column datatype='integer' name='category_id' />
+            <column datatype='integer' name='user_cnt' />
+            <column datatype='real' name='category_pct' />
+            <column datatype='real' name='cumsum_pct' />
+            <column datatype='string' name='用户分层' />
+            <column datatype='integer' name='人数' />
+            <column datatype='string' name='stage' />
+            <column datatype='integer' name='uv' />
+            <column datatype='real' name='整体转化率' />
+            <column datatype='real' name='环节转化率' />
+            <column datatype='string' name='Table Name' />
+          </columns>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='overall_data.csv' table='[overall_data#csv$]' type='table'>
+            <columns character-set='UTF-8' gridOrigin='A1:B6:no:A1:B6:1' header='yes' locale='zh_CN' separator=','>
+              <column datatype='string' name='指标' ordinal='0' />
+              <column datatype='integer' name='数值' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='behavior_type.csv' table='[behavior_type#csv$]' type='table'>
+            <columns gridOrigin='A1:C5:no:A1:C5:1'>
+              <column datatype='string' name='行为类型' ordinal='0' />
+              <column datatype='integer' name='计数' ordinal='1' />
+              <column datatype='real' name='占比' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='hour_stats.csv' table='[hour_stats#csv$]' type='table'>
+            <columns gridOrigin='A1:C25:no:A1:C25:1'>
+              <column datatype='integer' name='hour' ordinal='0' />
+              <column datatype='integer' name='active_users' ordinal='1' />
+              <column datatype='integer' name='behavior_cnt' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='dau_stats.csv' table='[dau_stats#csv$]' type='table'>
+            <columns gridOrigin='A1:B10:no:A1:B10:1'>
+              <column datatype='date' name='date' ordinal='0' />
+              <column datatype='integer' name='dau' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='category_stats.csv' table='[category_stats#csv$]' type='table'>
+            <columns gridOrigin='A1:E6667:no:A1:E6667:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='core_category.csv' table='[core_category#csv$]' type='table'>
+            <columns gridOrigin='A1:E368:no:A1:E368:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='overall_data.csv1' table='[overall_data#csv$]' type='table'>
+            <columns character-set='UTF-8' gridOrigin='A1:B6:no:A1:B6:1' header='yes' locale='zh_CN' separator=','>
+              <column datatype='string' name='指标' ordinal='0' />
+              <column datatype='integer' name='数值' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='RFM_segment.csv' table='[RFM_segment#csv$]' type='table'>
+            <columns gridOrigin='A1:C5:no:A1:C5:1'>
+              <column datatype='string' name='用户分层' ordinal='0' />
+              <column datatype='integer' name='人数' ordinal='1' />
+              <column datatype='real' name='占比' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv' table='[top30_category#csv$]' type='table'>
+            <columns gridOrigin='A1:E31:no:A1:E31:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='funnel_df.csv' table='[funnel_df#csv$]' type='table'>
+            <columns gridOrigin='A1:D4:no:A1:D4:1'>
+              <column datatype='string' name='stage' ordinal='0' />
+              <column datatype='integer' name='uv' ordinal='1' />
+              <column datatype='real' name='整体转化率' ordinal='2' />
+              <column datatype='real' name='环节转化率' ordinal='3' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv1' table='[top30_category#csv$]' type='table'>
+            <columns gridOrigin='A1:E31:no:A1:E31:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='category_stats.csv1' table='[category_stats#csv$]' type='table'>
+            <columns gridOrigin='A1:E6667:no:A1:E6667:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv2' table='[top30_category#csv$]' type='table'>
+            <columns gridOrigin='A1:E31:no:A1:E31:1'>
+              <column datatype='integer' name='category_id' ordinal='0' />
+              <column datatype='integer' name='behavior_cnt' ordinal='1' />
+              <column datatype='integer' name='user_cnt' ordinal='2' />
+              <column datatype='real' name='category_pct' ordinal='3' />
+              <column datatype='real' name='cumsum_pct' ordinal='4' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>指标</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[指标]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>指标</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>数值</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[数值]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>数值</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>行为类型</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[行为类型]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>行为类型</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>计数</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[计数]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>计数</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>占比</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[占比]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>占比</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hour</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hour]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>hour</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>active_users</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[active_users]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>active_users</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>behavior_cnt</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[behavior_cnt]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>behavior_cnt</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dau</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[dau]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>dau</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[category_id]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>category_id</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>user_cnt</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[user_cnt]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>user_cnt</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[category_pct]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>category_pct</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cumsum_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cumsum_pct]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>cumsum_pct</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>用户分层</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[用户分层]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>用户分层</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>人数</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[人数]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>人数</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[stage]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>stage</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>uv</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[uv]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>uv</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>整体转化率</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[整体转化率]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>整体转化率</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>环节转化率</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[环节转化率]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>环节转化率</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[overall_data.csv+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='反向uv' datatype='integer' name='[Calculation_322851798782599171]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='-[uv]' />
+      </column>
+      <column caption='overall_data.csv' datatype='table' name='[__tableau_internal_object_id__].[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='category_id (复制 2)' datatype='integer' name='[category_id (复制 2)_322851798795194373]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='[category_id]' />
+      </column>
+      <column aggregation='Sum' caption='category_id (复制)' datatype='integer' name='[category_id (复制)_322851798793469956]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='[category_id]' />
+      </column>
+      <column aggregation='Sum' caption='hour (复制)' datatype='integer' name='[hour (复制)_2238851964789153793]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='[hour]' />
+      </column>
+      <column datatype='string' name='[stage]' role='dimension' type='nominal' />
+      <column datatype='string' name='[指标]' role='dimension' type='nominal' />
+      <column datatype='string' name='[用户分层]' role='dimension' type='nominal' />
+      <column datatype='string' name='[行为类型]' role='dimension' type='nominal' />
+      <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+      <column-instance column='[stage]' derivation='None' name='[none:stage:nk]' pivot='key' type='nominal' />
+      <column-instance column='[指标]' derivation='None' name='[none:指标:nk]' pivot='key' type='nominal' />
+      <column-instance column='[用户分层]' derivation='None' name='[none:用户分层:nk]' pivot='key' type='nominal' />
+      <column-instance column='[行为类型]' derivation='None' name='[none:行为类型:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='zh_CN' class='hyper' dbname='C:/Users/29494/AppData/Local/Temp/TableauTemp/#TableauTemp_0fv9zun0yi8nhm1agmrbt0jfokfe.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/11/2026 02:33:00 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>指标</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[指标]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>指标</remote-alias>
+              <ordinal>0</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>数值</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[数值]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>数值</remote-alias>
+              <ordinal>1</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>行为类型</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[行为类型]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>行为类型</remote-alias>
+              <ordinal>2</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>计数</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[计数]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>计数</remote-alias>
+              <ordinal>3</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>占比</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[占比]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>占比</remote-alias>
+              <ordinal>4</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hour</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[hour]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hour</remote-alias>
+              <ordinal>5</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>active_users</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_users]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_users</remote-alias>
+              <ordinal>6</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>behavior_cnt</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[behavior_cnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>behavior_cnt</remote-alias>
+              <ordinal>7</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>793</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>8</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dau</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[dau]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dau</remote-alias>
+              <ordinal>9</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>category_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[category_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>category_id</remote-alias>
+              <ordinal>10</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5115</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>user_cnt</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[user_cnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>user_cnt</remote-alias>
+              <ordinal>11</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>624</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>category_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[category_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>category_pct</remote-alias>
+              <ordinal>12</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>780</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cumsum_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[cumsum_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cumsum_pct</remote-alias>
+              <ordinal>13</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5115</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>用户分层</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[用户分层]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>用户分层</remote-alias>
+              <ordinal>14</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>人数</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[人数]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>人数</remote-alias>
+              <ordinal>15</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[stage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stage</remote-alias>
+              <ordinal>16</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>uv</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[uv]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>uv</remote-alias>
+              <ordinal>17</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>整体转化率</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[整体转化率]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>整体转化率</remote-alias>
+              <ordinal>18</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>环节转化率</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[环节转化率]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>环节转化率</remote-alias>
+              <ordinal>19</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Table Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Table Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Table Name</remote-alias>
+              <ordinal>20</ordinal>
+              <family>overall_data.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:行为类型:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;buy&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;pv&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;cart&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;fav&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:stage:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;购买&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;有意向(加购/收藏)&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;浏览&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:用户分层:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;重要价值用户&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;低价值用户&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;重要保持用户&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;一般价值用户&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:指标:nk]' type='palette'>
+            <map to='#e15759'>
+              <bucket>&quot;独立用户数&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;总行为记录数&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;独立商品数&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;独立类目数&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;中国&quot;' />
+      </semantic-values>
+      <default-sorts>
+        <manual-sort column='[none:Forecast Indicator:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;实际&quot;</bucket>
+            <bucket>&quot;估计&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+      </default-sorts>
+      <object-graph>
+        <objects>
+          <object caption='overall_data.csv' id='overall_data.csv_4D261C1D530A4AEE9E3C82CCAEACA6E3'>
+            <properties context=''>
+              <relation all='true' name='overall_data.csv+' type='union'>
+                <columns character-set='UTF-8' header='yes' locale='zh_CN' separator=','>
+                  <column datatype='string' name='指标' />
+                  <column datatype='integer' name='数值' />
+                  <column datatype='string' name='行为类型' />
+                  <column datatype='integer' name='计数' />
+                  <column datatype='real' name='占比' />
+                  <column datatype='integer' name='hour' />
+                  <column datatype='integer' name='active_users' />
+                  <column datatype='integer' name='behavior_cnt' />
+                  <column datatype='date' name='date' />
+                  <column datatype='integer' name='dau' />
+                  <column datatype='integer' name='category_id' />
+                  <column datatype='integer' name='user_cnt' />
+                  <column datatype='real' name='category_pct' />
+                  <column datatype='real' name='cumsum_pct' />
+                  <column datatype='string' name='用户分层' />
+                  <column datatype='integer' name='人数' />
+                  <column datatype='string' name='stage' />
+                  <column datatype='integer' name='uv' />
+                  <column datatype='real' name='整体转化率' />
+                  <column datatype='real' name='环节转化率' />
+                  <column datatype='string' name='Table Name' />
+                </columns>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='overall_data.csv' table='[overall_data#csv$]' type='table'>
+                  <columns character-set='UTF-8' gridOrigin='A1:B6:no:A1:B6:1' header='yes' locale='zh_CN' separator=','>
+                    <column datatype='string' name='指标' ordinal='0' />
+                    <column datatype='integer' name='数值' ordinal='1' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='behavior_type.csv' table='[behavior_type#csv$]' type='table'>
+                  <columns gridOrigin='A1:C5:no:A1:C5:1'>
+                    <column datatype='string' name='行为类型' ordinal='0' />
+                    <column datatype='integer' name='计数' ordinal='1' />
+                    <column datatype='real' name='占比' ordinal='2' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='hour_stats.csv' table='[hour_stats#csv$]' type='table'>
+                  <columns gridOrigin='A1:C25:no:A1:C25:1'>
+                    <column datatype='integer' name='hour' ordinal='0' />
+                    <column datatype='integer' name='active_users' ordinal='1' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='2' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='dau_stats.csv' table='[dau_stats#csv$]' type='table'>
+                  <columns gridOrigin='A1:B10:no:A1:B10:1'>
+                    <column datatype='date' name='date' ordinal='0' />
+                    <column datatype='integer' name='dau' ordinal='1' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='category_stats.csv' table='[category_stats#csv$]' type='table'>
+                  <columns gridOrigin='A1:E6667:no:A1:E6667:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='core_category.csv' table='[core_category#csv$]' type='table'>
+                  <columns gridOrigin='A1:E368:no:A1:E368:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='overall_data.csv1' table='[overall_data#csv$]' type='table'>
+                  <columns character-set='UTF-8' gridOrigin='A1:B6:no:A1:B6:1' header='yes' locale='zh_CN' separator=','>
+                    <column datatype='string' name='指标' ordinal='0' />
+                    <column datatype='integer' name='数值' ordinal='1' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='RFM_segment.csv' table='[RFM_segment#csv$]' type='table'>
+                  <columns gridOrigin='A1:C5:no:A1:C5:1'>
+                    <column datatype='string' name='用户分层' ordinal='0' />
+                    <column datatype='integer' name='人数' ordinal='1' />
+                    <column datatype='real' name='占比' ordinal='2' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv' table='[top30_category#csv$]' type='table'>
+                  <columns gridOrigin='A1:E31:no:A1:E31:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='funnel_df.csv' table='[funnel_df#csv$]' type='table'>
+                  <columns gridOrigin='A1:D4:no:A1:D4:1'>
+                    <column datatype='string' name='stage' ordinal='0' />
+                    <column datatype='integer' name='uv' ordinal='1' />
+                    <column datatype='real' name='整体转化率' ordinal='2' />
+                    <column datatype='real' name='环节转化率' ordinal='3' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv1' table='[top30_category#csv$]' type='table'>
+                  <columns gridOrigin='A1:E31:no:A1:E31:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='category_stats.csv1' table='[category_stats#csv$]' type='table'>
+                  <columns gridOrigin='A1:E6667:no:A1:E6667:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0l3rrfn0ilua0311t42y20sez2jv' name='top30_category.csv2' table='[top30_category#csv$]' type='table'>
+                  <columns gridOrigin='A1:E31:no:A1:E31:1'>
+                    <column datatype='integer' name='category_id' ordinal='0' />
+                    <column datatype='integer' name='behavior_cnt' ordinal='1' />
+                    <column datatype='integer' name='user_cnt' ordinal='2' />
+                    <column datatype='real' name='category_pct' ordinal='3' />
+                    <column datatype='real' name='cumsum_pct' ordinal='4' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Top30类目排名'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column datatype='integer' name='[behavior_cnt]' role='measure' type='quantitative' />
+            <column aggregation='Sum' caption='category_id (复制 2)' datatype='integer' name='[category_id (复制 2)_322851798795194373]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='[category_id]' />
+            </column>
+            <column datatype='integer' name='[category_id]' role='measure' type='quantitative' />
+            <column datatype='real' name='[category_pct]' role='measure' type='quantitative' />
+            <column-instance column='[category_id (复制 2)_322851798795194373]' derivation='None' name='[none:category_id (复制 2)_322851798795194373:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[behavior_cnt]' derivation='Sum' name='[sum:behavior_cnt:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[category_pct]' derivation='Sum' name='[sum:category_pct:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:category_id (复制 2)_322851798795194373:ok]' />
+              <groupfilter function='member' level='[none:category_id (复制 2)_322851798795194373:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='width' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' value='88' />
+            <format attr='title' class='0' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:category_pct:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#f1e7dd</color>
+                <color>#f1ddc9</color>
+                <color>#f1d3b5</color>
+                <color>#f1c9a1</color>
+                <color>#f1bf8e</color>
+                <color>#f1b57a</color>
+                <color>#f1ab66</color>
+                <color>#f1a152</color>
+                <color>#f1973e</color>
+                <color>#f28e2b</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:category_pct:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='right' />
+              </style-rule>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='font-size' value='7' />
+                <format attr='font-weight' value='bold' />
+                <format attr='color' value='#ffffff' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]</rows>
+        <cols>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]</cols>
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]</field>
+                  <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]</field>
+                  <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:category_pct:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>4756105</value>
+                <value>638562</value>
+                <value>31.944151936348014</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{6A2275DC-6BA7-4323-BE20-324BE9AC0400}' />
+    </worksheet>
+    <worksheet name='小时活跃分布'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column datatype='integer' name='[active_users]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[behavior_cnt]' role='measure' type='quantitative' />
+            <column aggregation='Sum' caption='hour (复制)' datatype='integer' name='[hour (复制)_2238851964789153793]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='[hour]' />
+            </column>
+            <column datatype='integer' name='[hour]' role='measure' type='quantitative' />
+            <column-instance column='[hour (复制)_2238851964789153793]' derivation='None' name='[none:hour (复制)_2238851964789153793:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[active_users]' derivation='Sum' name='[sum:active_users:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[behavior_cnt]' derivation='Sum' name='[sum:behavior_cnt:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:hour (复制)_2238851964789153793:ok]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:hour (复制)_2238851964789153793:ok]' />
+              <groupfilter function='member' level='[none:hour (复制)_2238851964789153793:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:hour (复制)_2238851964789153793:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:active_users:qk]' scope='rows' value='活跃用户数' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#f2eada</color>
+                <color>#f3e3c3</color>
+                <color>#f5dcab</color>
+                <color>#f6d593</color>
+                <color>#f8ce7c</color>
+                <color>#f9c763</color>
+                <color>#fac04b</color>
+                <color>#fcb832</color>
+                <color>#fdb119</color>
+                <color>#ffaa00</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:active_users:qk]</rows>
+        <cols>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:hour (复制)_2238851964789153793:ok]</cols>
+      </table>
+      <simple-id uuid='{B9B996B7-8B71-403E-8887-F9E9E78FB45F}' />
+    </worksheet>
+    <worksheet name='指标总览'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>&lt;</run>
+            <run>Sheet Name</run>
+            <run>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column-instance column='[指标]' derivation='None' name='[none:指标:nk]' pivot='key' type='nominal' />
+            <column-instance column='[数值]' derivation='Sum' name='[sum:数值:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[指标]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[数值]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:指标:nk]' />
+              <groupfilter function='member' level='[none:指标:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='25' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]' value='10' />
+            <format attr='font-weight' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:数值:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]</cols>
+      </table>
+      <simple-id uuid='{81F7BD72-86BC-4C79-867C-BE03C3155589}' />
+    </worksheet>
+    <worksheet name='日活跃用户趋势'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[dau]' role='measure' type='quantitative' />
+            <column-instance column='[date]' derivation='Day' name='[dy:date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[dau]' derivation='Sum' name='[sum:dau:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[dy:date:ok]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[dy:date:ok]' />
+              <groupfilter function='member' level='[dy:date:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[dy:date:ok]' direction='ASC'>
+            <dictionary>
+              <bucket>25</bucket>
+              <bucket>26</bucket>
+              <bucket>27</bucket>
+              <bucket>28</bucket>
+              <bucket>29</bucket>
+              <bucket>30</bucket>
+              <bucket>1</bucket>
+              <bucket>2</bucket>
+              <bucket>3</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[dy:date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:dau:qk]' scope='rows' value='日活跃用户数' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-color' value='#ffbe7d' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-color' value='#ffbe7d4b' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='exp' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-color' value='#00000067' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:dau:qk]</rows>
+        <cols>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[dy:date:ok]</cols>
+      </table>
+      <simple-id uuid='{E284FC17-9C1B-4CF3-974A-CAA5F7A8C919}' />
+    </worksheet>
+    <worksheet name='用户价值分层'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column-instance column='[用户分层]' derivation='None' name='[none:用户分层:nk]' pivot='key' type='nominal' />
+            <column-instance column='[占比]' derivation='Sum' name='[pcto:sum:占比:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[人数]' derivation='Sum' name='[sum:人数:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[人数]' role='measure' type='quantitative' />
+            <column datatype='real' name='[占比]' role='measure' type='quantitative' />
+            <column datatype='string' name='[用户分层]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:用户分层:nk]' />
+              <groupfilter function='member' level='[none:用户分层:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[pcto:sum:占比:qk]' value='p0.0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]' />
+              <size column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[pcto:sum:占比:qk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:人数:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='color' value='#ffffff' />
+                <format attr='font-weight' value='bold' />
+                <format attr='font-size' value='10' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{33AC055A-E81E-489F-9C24-794ACD61B142}' />
+    </worksheet>
+    <worksheet name='用户转化漏斗'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column-instance column='[stage]' derivation='None' name='[none:stage:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[stage]' role='dimension' type='nominal' />
+            <column-instance column='[uv]' derivation='Sum' name='[sum:uv:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[环节转化率]' derivation='Sum' name='[sum:环节转化率:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[uv]' role='measure' type='quantitative' />
+            <column datatype='real' name='[环节转化率]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:stage:nk]' />
+              <groupfilter function='member' level='[none:stage:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='1' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' field-type='quantitative' fold='true' scope='cols' synchronized='true' type='space' />
+            <format attr='display' class='1' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' scope='cols' value='false' />
+            <format attr='render-fold-reversed' value='true' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='10' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#f1e7dd</color>
+                <color>#f1ddc9</color>
+                <color>#f1d3b5</color>
+                <color>#f1c9a1</color>
+                <color>#f1bf8e</color>
+                <color>#f1b57a</color>
+                <color>#f1ab66</color>
+                <color>#f1a152</color>
+                <color>#f1973e</color>
+                <color>#f28e2b</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='header-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:环节转化率:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='auto' />
+                <format attr='vertical-align' value='auto' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f28e2b' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk]' x-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]</rows>
+        <cols>([federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk] + [federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:uv:qk])</cols>
+      </table>
+      <simple-id uuid='{D3DC9283-5107-445B-9C9C-66FA15BF104D}' />
+    </worksheet>
+    <worksheet name='行为类型分布'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='overall_data' name='federated.0m5tnsp10holkt11o4qme0ggtd7g' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m5tnsp10holkt11o4qme0ggtd7g'>
+            <column-instance column='[行为类型]' derivation='None' name='[none:行为类型:nk]' pivot='key' type='nominal' />
+            <column-instance column='[计数]' derivation='Sum' name='[sum:计数:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[行为类型]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[计数]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:行为类型:nk]' />
+              <groupfilter function='member' level='[none:行为类型:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:计数:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:计数:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]' />
+              <text column='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:计数:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f28e2b' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:计数:qk]</rows>
+        <cols>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]</cols>
+      </table>
+      <simple-id uuid='{6D07F865-1941-436C-BB07-0B72C005516A}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='电商用户行为看板'>
+      <style />
+      <size maxheight='2068' maxwidth='1366' minheight='2068' minwidth='1366' preset-index='0' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='6' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='99226' id='25' param='horz' type-v2='layout-flow' w='98828' x='586' y='387'>
+            <zone h='99226' id='23' type-v2='layout-basic' w='98828' x='586' y='387'>
+              <zone h='57834' id='19' param='horz' type-v2='layout-flow' w='98828' x='586' y='387'>
+                <zone h='57834' id='17' type-v2='layout-basic' w='98828' x='586' y='387'>
+                  <zone h='29026' id='15' param='horz' type-v2='layout-flow' w='98828' x='586' y='387'>
+                    <zone h='29026' id='13' type-v2='layout-basic' w='98828' x='586' y='387'>
+                      <zone h='3082' id='10' param='horz' type-v2='layout-flow' w='98828' x='586' y='387'>
+                        <zone h='3082' id='8' type-v2='layout-basic' w='98828' x='586' y='387'>
+                          <zone h='3082' id='5' type-v2='text' w='98828' x='586' y='387'>
+                            <formatted-text>
+                              <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='思源宋体 CN Heavy' fontsize='16'>电商用户行为看板</run>
+                            </formatted-text>
+                            <zone-style>
+                              <format attr='border-color' value='#000000' />
+                              <format attr='border-style' value='none' />
+                              <format attr='border-width' value='0' />
+                              <format attr='margin' value='4' />
+                            </zone-style>
+                          </zone>
+                        </zone>
+                      </zone>
+                      <zone h='5815' id='11' name='指标总览' w='98828' x='586' y='3469'>
+                        <zone-style>
+                          <format attr='border-color' value='#f28e2b' />
+                          <format attr='border-style' value='solid' />
+                          <format attr='border-width' value='1' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                      <zone h='20129' id='12' name='行为类型分布' w='98828' x='586' y='9284'>
+                        <zone-style>
+                          <format attr='border-color' value='#f28e2b' />
+                          <format attr='border-style' value='solid' />
+                          <format attr='border-width' value='1' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                  </zone>
+                  <zone h='28808' id='16' name='小时活跃分布' w='49414' x='586' y='29413'>
+                    <zone-style>
+                      <format attr='border-color' value='#f28e2b' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='1' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='28808' id='21' name='日活跃用户趋势' w='49414' x='50000' y='29413'>
+                    <zone-style>
+                      <format attr='border-color' value='#f28e2b' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='1' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='41392' id='22' name='Top30类目排名' w='49414' x='586' y='58221'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='20551' id='27' name='用户转化漏斗' w='49414' x='50000' y='58221'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='20841' id='29' name='用户价值分层' w='49414' x='50000' y='78772'>
+                <zone-style>
+                  <format attr='border-color' value='#f28e2b' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1950' minheight='1950' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='33' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='99226' id='32' param='vert' type-v2='layout-flow' w='98828' x='586' y='387'>
+                <zone h='3082' id='5' type-v2='text' w='98828' x='586' y='387'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#f28e2b' fontname='思源宋体 CN Heavy' fontsize='16'>电商用户行为看板</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='5815' id='11' is-fixed='true' name='指标总览' w='98828' x='586' y='3469'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='20129' id='12' is-fixed='true' name='行为类型分布' w='98828' x='586' y='9284'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='28808' id='16' is-fixed='true' name='小时活跃分布' w='49414' x='586' y='29413'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='28808' id='21' is-fixed='true' name='日活跃用户趋势' w='49414' x='50000' y='29413'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41392' id='22' is-fixed='true' name='Top30类目排名' w='49414' x='586' y='58221'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='20551' id='27' is-fixed='true' name='用户转化漏斗' w='49414' x='50000' y='58221'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='20841' id='29' is-fixed='true' name='用户价值分层' w='49414' x='50000' y='78772'>
+                  <zone-style>
+                    <format attr='border-color' value='#f28e2b' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{94D28A1B-7EDE-49EB-86D2-D4C94D1EBAB9}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='指标总览'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:指标:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E6B89F5D-DC58-4771-A599-DC8688DAD42E}' />
+    </window>
+    <window class='worksheet' name='行为类型分布'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{13A23F8D-4F8E-4F9A-AB87-B1D9BA74E720}' />
+    </window>
+    <window class='worksheet' name='日活跃用户趋势'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[yr:date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3E3DA149-49C1-41F5-A370-C6F643130566}' />
+    </window>
+    <window class='worksheet' name='小时活跃分布'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:hour (复制)_2238851964789153793:ok]</field>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:behavior_cnt:qk]</field>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:hour (复制)_2238851964789153793:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F184ED47-3ED5-47A1-A0EC-0883E870608C}' />
+    </window>
+    <window class='worksheet' name='用户转化漏斗'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6C7068F3-5BE8-487C-AE60-BE983F6404D5}' />
+    </window>
+    <window class='worksheet' name='用户价值分层'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0D1360B7-3717-4F8F-8FAF-4BCAE67FD220}' />
+    </window>
+    <window class='worksheet' name='Top30类目排名'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:category_pct:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:category_id (复制 2)_322851798795194373:ok]</field>
+            <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[sum:category_pct:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4CA09F07-5052-408F-BD73-91CA21157B9B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='电商用户行为看板'>
+      <viewpoints>
+        <viewpoint name='Top30类目排名' />
+        <viewpoint name='小时活跃分布'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='指标总览'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='日活跃用户趋势'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='用户价值分层'>
+          <highlight>
+            <color-one-way>
+              <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:用户分层:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='用户转化漏斗'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:stage:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='行为类型分布'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0m5tnsp10holkt11o4qme0ggtd7g].[none:行为类型:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='12' />
+      <simple-id uuid='{57272223-8060-4533-AAE5-F6A7958E0A94}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Top30类目排名' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAgAElEQVR4nO29Z3McV7rn+css74AqeO8dHUCCnpREqtV9dW/3XDNxZ2fuvJh3+y02JuJ+
+      gv0QGzMxMRE7sTEz3S11y4uiSNGTAOG9rUIVyvtKsy+KBAmgsrpVhEhIdX4RDCITB089mXX+
+      edyTz5F0XdcRCKoU+V07IBC8S96qAFRVfZsfJxD8RUQLIKhqhAAEVY250j/UdR1d15EkCU3T
+      kCSp+LOug1Zgfm4BX2MLsd0dWrv68TitR+m3QHAkVCQATc3z7OkE9S2dFKKbrIXTtLR2Et1a
+      RJKgof8cC0tLvNdYR06y4xaVX3BMqUgAW3NPWA/nUE0hGt0OPA4Vi9VMMJLhtzfG+OTJIqg5
+      Pvv8G379j/8OdB1V01BVFTHrKjhOVCSAVDrL8MkxNh59Q9v1G5zrsfOHT75ClkFR8thsNnK6
+      xAc3LvPg4VN+/f55TCYTwN7/AsFxoKJBcN/JMWJbC/i6Bkj6V5manuPk6Bgnh7qZWApy/mQP
+      docLzexGTwWIxNNH7bdAcCRIb3MlWFVV8n/+v9CTO3vnrOP/CXP/h2/LBYFgHxXPAlWK6n+G
+      Hl3bO9aGP37bLggEe4h1AEFVIwQgqGqEAARVjRCAoKoRAhBUNUIAgqqmYgEkorusbwXIJiNM
+      TEwQiqXY9W8wMTlFOpvlD//7f7HtD/DN11+TSOeP0meB4MioaB0gE93m/sQ61y+P88OtLxi7
+      fJU7d+6jF9JcP9vPw+kNdEkivL3GyNlLuB2WvejRQ+iI+CDBO6MiASzPTWO2N/KnTz8FWcVh
+      d5BPx9Ex4/F4iMxuIucSrG6oyPW9NNU60DStWNEPVHZN19E07UguRiD4sVQkgPqGRpIpF06L
+      jLvGw3bAj7uuBbIR1ja26exoZzW6zm8+/JBPP/uWgbbfYjG/CIKTpH22ZFkSAXKCd0ZFAmjq
+      PY0U2Mbac5Nal5WtLT/vXb0ASoZgJMloo4966zg5BS6NnyGTK7wSgEBwjKhIAJIk0dTStnfc
+      3tHxwpqL9lYXAF3dPQDUeWvfzEOB4CdETIMKqhohAEFVIwQgqGqEAARVjRCAoKoRAhBUNT+J
+      ADQ1z+ryEruRKGsry6SyhZ/iYwSCN6aidYBcOshnn92nsaODRqfO8k6c1vYu0sE1FFWhdeg8
+      T54+44PrlwnGs7R3vfVXjwWCv4rKaqaiUVNXh8fjQZLS+DxOPG4ni1MJfntjlE+fLmCSVb76
+      6hYf/cM/I0vFjBCqqh6OBVI1FEU5imsRCH40la0E22q4eu0SX//x94z/6td022T+8OlXSHKx
+      opvNZgqqxsVLZ3n4eJIPr469ivc5GAtkkjGbRQsheDdUVPMSoS0W/AnqOvsJLEyzJVsYPHEa
+      ORvm6fwW506e5kF4FbPTRzo4TSQ+SF2N86h9FwjemLeeGCvz//z9vrxAto/+M9bR//C2XBAI
+      9iGmQQVVjRCAoKoRAhBUNUIAgqpGCEBQ1QgBCKoaIQBBVVORAFQly+P793k6OUsuk2BqaopY
+      MktsN8DUzBy5XJbPPv2E7cAO3926JRJjCY4tFQmgkI5gcjUxPNDDg7t3aWlv4+7de9y594hW
+      l8LDuW1yikJyd5v+k2fFFqmCY0tFoRAWew2yssDnX8yi6xncLhe5VBQdM16vl+D8JqZcgufT
+      c5zydqG/SH4lguEEx42KBBDa3qKhcwD/xiY2t5tILIqjpgE9F2MnGKKtrY1Ays/f/vomf/7y
+      DgOtvxHBcIJjSUU1r7G9m+XlZc6/d5Nal5mlpTXef+8y5JNs7MQ419/Akj5ALJlnpL+TSCIj
+      guEEx5KKBCCbrfQPDu8dDwwOFH+w1DLQW0yENXTiBADNjfVv6KJA8NMhpkEFVY0QgKCqEQIQ
+      VDVCAIKqRghAUNUIAQiqmp8oMZbCjt9PIpliJ+AnmxcrvYLjScVLsPHQGrefbnK60828P0pL
+      WxeF6DaZXJ7O4XPc/e4WNz64zvyKn4v1jUfps0BwZFQkALWQYXl7BwoKeR28Hg91vhoeTD/n
+      b98/w58nFrBZzXx/63tu/O7fYjHJIjGW4FhSkQAC68vkCho7AT/X3rtAj03nD3/6FpnilqeS
+      JIFS4NTpkzydmOX9iydFLJDgWFJRzWvrO0kbGQoZMyszT5BtLnoHh5AzYR7NrHH2xBnuBZdw
+      epvYnfyWyHCPiAUSHEtEYixBVSOmQQVVjRCAoKo5FqNPLRUi8+i/7jvnvPx/Illd78gjQbVw
+      LASgq3nU3cX95zQVyaC8QHBUiC6QoKoRAhBUNUIAgqqmYgHoWoGt7R3UfIa52VlS2QKp2C6z
+      C8sU8jm+/uJz/DtB7n5/u+LEWGrCT2Hz8d4/JThXqbsCQUkqHATrLM0+4eliijaPwsDoOW5/
+      /wN6PsH4SCeP5gMkMxkykR3aB05VnBhL2Z4kN/unvWOTrwtz41BlLgsEJahIABH/KmnZhVmL
+      E4onGffUkE2E0THTUF/H90vFxFiPnk5y/mbnX0yMhaoe+gxVVdE0bd85XUcEzgmOlMoywzlq
+      cKXTJFMJWhvsxBMJ7J469HyC3XCY5uZmQik/v/3V+3z2zT26/+6jssFwe797DZPJhCbv76FJ
+      EiJwTnCkVFSb3LV1uGtrsNsbaGpws7i8zrWrlyCXYDMYY3ywiTm1i3hapb+jUSTGEhxb3uBx
+      aqatrQmA4eEXSbIc9Qx7i4mwTo+OASIxluB4I6ZBBVXNz7JDnV+7h5ZN7B2bGwYw13W/Q48E
+      P1d+ngJYf4gW39o7lsxWIQBBRfwsBVAKLZck/fC/7DvnPPcvyA7vO/JI8HPgFyMANBUtvr3v
+      lK6JNQNBecQgWFDV/CQtgK6pJJMpLDYbhVwOu9ONxSy0Jjh+VCSA1O4mD2Y2MJvN9DQ4mNvc
+      pbmtC1IhEuks3SOjfPOn33Pz5g2m5la4cvlyaQFIQhSCd0tFAnB4Wxg/7eD7+89Ie0x4a2pp
+      aarj+2+e8/F7p/ni+RIul5NH9+5z7W/+Hrv1VWIsyVaD9Vf/GTUwieyoQ5OtPz4W6GA8kaah
+      qof7+6qqoovYIUEZKtsiyWRCU1VMaoHOoVHMapo/fvYdEiBJEpquQSFH9+Agk9OLXD83tBfv
+      U9BV1PUfULceYxr/T8iSjPxjY4EOxhPJMibT4UsxmUyYROyQoAwV9UFC6/NMzq9jcbiYfPg9
+      03OLdPT00dni48HzJc4M95BVdLxN7WzMPCQcT7/6Y11DWf8Bc/+vUHeX0FWxibbg3VHR47Gh
+      c5CGzvJlOv/9vwDwH/7jf9z/C7WAZeR36MkddDWPZLFX4oJAcCS8/f6B2Y5eyGA583+gp3fR
+      C9m37oJA8JK3LgDJYsfUMEhh8n8AEub+m2/bBYFgj7cuAC0VInfr/wZdx9R1+dCMjkDwNnk3
+      UyR7IQoSiDGA4B3y9rtAZgfmsX9Bru1Ei22i5xJ/+Y8Egp+It78Ua7YieVrB5gGtgCRb3roL
+      AsFL3noLoOcSaKE5JHstsrcbXc29bRcEgj0qagEKmTiPnzxhen6JdDTI4ydP8Ifi+NeXePTk
+      CclMhv/vf/y/bPn9fP75F/sSY8muRpBk9MQ2auA5kkmMAQTvjso2yVNVuvsGuXfnNv4VjUvv
+      vc83394FJcfNi8P8MLmKxWZja3mec5ffw+2woGla8V96FymfRLI4kWo8aIU0knZ4JkjXNA5u
+      XqPrvIgPOnheL4ZfHLKhH4onEghep6IWwO72kY/5MZkdpPM5LBYLSi6NooDd7iCRTEAuQSyR
+      ZCsY3fe3kmxBrmlDrh+AQgbJXLoF+NGTo2I2VVABFbUAuxuL7GbNUEjR0tjA0vIK3qYOSIeY
+      XVqlr6eXmeAS7126zKd/+oL+tn/Eabei6zq6kkHXVMwtZ1B350HLI8mHdwKQZbm42+RrSFLx
+      PBw8L704vx9JLn1eIHhJRQKoa+9FjkTo7fwVDquJSDTGQN8AqAXi6SzeGhetno8wW+z85qMP
+      D1Vkdelr1KWvgeImeQLBu6IiAUiSjK/uVcKrurq64g8mG3VWGwD1DQ0AuF0iI5zg+CL6B4Kq
+      RghAUNUIAQiqGiEAQVUjBCCoaoQABFVNRdOguq4XU5zIMjKgvPjZJEmomo6EwvzsAr6mFmK7
+      AVq7BireJ+xNUeLbFHZX9o5lqxNb+9g78UVw/KhIAOHNBWa2EgR3goz2NbEeydLS2kF4Yx6z
+      WcbXc5aF5SWuN/nIy07c76jyA6jpKIXg/N6xbK/F1j5Gdu0Bajq8d95S34e1ceBduCh4h1Qk
+      AF9bP1da8nz+9R3MNgceu4rJLBOKZvndzTH++HgR1Byff/4Nv/7Hfwe6jnqUm+T9iMRYh2xQ
+      tKGkdtGSO3vnJWc9skiiVXVUthKMzuSzCa5cuw75NB09Dv7wyVfIJijk89hsdnK6xI2bV3nw
+      4Bm//uD80W6S9yMSY+kHbVC0cTA8Q5ZlsQFfFVJZF2h7he3dBOmJCWo9VlQNTo2dRc6GmVgJ
+      cf7USR7FN1BNLshME4mnxSZ5gmNJRQKob+/n4/b+Er9poefFT7/+m48BaP347yrzTCB4C4hp
+      UEFVIzq9r6HrOlpm/ws8st2DJIvb9EtFfLOvoxVIzX6+75Rr6CNMrrp35JDgp0Z0gQRVjRCA
+      oKoRAhBUNUIAgqqmokFwIZtkbmEZs6OW7iYPcysbtHX2QSbMVijOwGA/X/75T5y/dIXZ6SnO
+      X77+zoLhjgJNyaHnX9vlRpIxOWrfnUOCI6OyXSLjMZo7+/n+my8IrFg5e/kat+/ch0Ka984N
+      8GB6HWSZ0NYqJ8cv43ZYiilRdP1w/h69dIZ0XdfRDyXA4kWyLP1g4UNJtF7aLkXJshj4gY4a
+      D5DdeLJ3TjLbcZ/4TWnjgp8VFQnA29ROxL9CZ/9J/CuT2O12Cuk4OmbcbjfR6CZyLsHGloa5
+      vo/GGgfaXqa3w1nd9BLZ23SDSq1pWon6XzozXPEzDwfDaSWzzpXOIqdpZfwQ/OyprAWI+Hkw
+      tcbJkSHUmJet7W089a3omQgr61t0dXawEl3n5o0b/Omzb+lv/x1Wc+lgOEmWkE2HhyKyLCNL
+      h4PhTCZTCRsyJvlwQJ1sktEO2qBo43DSLQlTCT9Msox6oCwv/FBSu2ivbfFksrowOb2HbAiO
+      L5Vtk2pxMNjXhaIonL18nR1/gOtXzoOSIRRNcabRR4P1AgVN5vLFs+TyhVcC+AWRD62gJAJ7
+      x5a6bhxCAD8rKtso211Lj/vVILCtvf2FNRdtLS4AOrq6APDV1ryhiwLBT4eYBhVUNUIAgqpG
+      CEBQ1QgBCKoaIQBBVSMEIKhqfpIXYjQlz+rqGh5fPclYmIaWLtyO6tgOVdd1UmsP951zNA1h
+      cojp4ONIZZvkFbJ88ftPGPv4t2RWp1ncSdDa3kV6ZxVFU2kZPM/E5CTvX7tMOKnQZauuF8+0
+      XGrfsa4fznskOB5UVDNNFjvN9bXF4DGzFZ/bidvlYDGU5Lc3Rvn06QIyKl9++S0f/cM/I0nF
+      JFXHKTHWwfgeTdNQlBJ+aIdtoL+0cdC/F8m/SviBSLp1LHnjR3NTezddfSb+8MlXSHLxy7aY
+      LeQ1nStXx3n0eJIPr539mSTGKuGHbIKDG+298CN/KFbJ+FpE0q3jSUXfipLLkMgXkLcDRNIh
+      FMnM0MkzyNldns5vc+7kKR5EVpHtXjK700TiQyIxluBYUpEAzDYH7/364xdHXa/9pmPvp7/7
+      3b8B4Hd//w+V+vaLQitkUdKxVyckCWtN07tzSACItChvDTWXIhtaenVCMmGtaaKQDKG+Nmg2
+      2VxY3A3vwMPqRAjgHaOkYxSSob1ji7sBi7uBdGAeXhtkW71tmO2ed+HiLxohgGOKko7uE4DF
+      04iSTZINLe8r52o/jZKOomYTe+dkqwOrp/Gt+fpzRgjg54Su7XsD7SVKJk4h8WqvA7PTKwTw
+      VyJCIQRVjWgBfsEk1ifQ1cLesb2hG4vLh64U9pWTzNZD6yLVghBAlaHlM6T8c/vOeTpHQfrl
+      vbP911BRF0hTC8xPTZMuqOQzcaampogms0RDfp5Pz5LNZfnzJ39kO7DDd7e+JZHOH7XfgiNG
+      UxW0Qu7VvwOtxC+VCvcIk9jdXMPT3cfivbucPH+Ju3fvQSHJ5TO9PJzdJq+qJELb9J8a30uM
+      dRQchZ3jbuNd+JdPhMjHXw2kTTYXzqY+8vEg2mvdKIuzFpPN9cb+HRcqE4DJjMNWDG+OpzO4
+      nC7yqSg6Zry1tYTmNjHlEkzPznHC20WL72XA2psHw5W08SOD4VRVfeNguKKNHxEMd6hCFvda
+      PpjQSzOwoakalIgqLe2HbmxDPpzQS1GUEve6aCOfCqMrr7XgJguaZCIb3txX3lHXgVQiHuu4
+      U/FG2cUshzoNNW7C0QiO2kbIxQjsBGlvb8Of2ubjj27ypy/vMND2N1UfDHc4+52E2WymIMm8
+      XlVlqfRulbJJRiqR/KuY5OugH5KhjVLJv8xmM+qhe120ISHtS8QnyzImWQZl/3SsySSjKVkK
+      mdfWI8wWbJ7jvapd8fsAzpY2srthzl/7gJWVNT64fgkKKTZ34pztbmCZIeLpAicHu4klMvhE
+      MNwvHrWQpZB6tfm4bLFj8zSgKYV9rZQkm5CPSWtRWTCc1cHQ8MjecV//ix0jLTX09RTffBp8
+      8fumhvo3dFHwcycT3kQtZPaObZ5GrJ7S9eJtT8ceDxkKqg5dU0n6F/adczX1IpvMaK+N5yRJ
+      Qjb/dKn1hQAEx4pCJkE29irfqmyy4G7uKzmrdRSthRCA4GdBOryF+tomJc66dsy2Nx9Xilgg
+      QVUjWgDBzxYlnyGXjOwdS5KM09dCIZdGe23tQjZbsdicqEp+3+YqssksBCD4+aJrGmr+tfWI
+      F2MCJZOkkE3unbbY3VhsTlK7m/sWJB3e5p+mC6SpBfzbW8QTSQL+bTJ5kRJEcDx54xZgbW6C
+      BX+UlrYu8pEtsvk8HcPj3Pv+e268f52ldT8XGsTL34LjyRu3AIoOXo8bn9fDhj/ChVP9PJte
+      wGox8d2t25w8M4rZJJdNjGUUP/NLSox1eFM9vRiDUyIWSCmRRKvcfSoVC/RjbBjFAimKcmin
+      zr2YrhJ+HL5P5WwYfV/7bRt9X3v1qdS1HPxuX96PAzOpmqq+uQA6e4cZOz3M/bv3ig7rWnFz
+      O7XAmdETPHk2A5KEyWQqucFduVgg+QhigQ7Z4MfHAh208TIW6HAMzl9/LS9jgQ5uBFguFsjI
+      9o+LBTpsw2w2l7jXr2KB9tmQf8Q1lrVh9H3tt230fe3Vp1LXcvC7fXk/DiwbyCbTmwtgeuIR
+      UzML9A0O09fVzKOZNcZO9KBJFhy1jUTWZ4jE03/ZkEDwDnjjMcDo+SuvHfXu/fQP//RvAfin
+      f/7nN/0IgeAnQyyECaoaIQBBVSMEIKhqjlQAmqqSzeVQlRzPJ54RCO4yMzUpXooXHFuONBTi
+      7ndfY7dbcHecYXl1ldamOlRLDW7nTxfPLRC8CUfYAijsxnKcPdHP7PwSKFk+//IWrW2tB6df
+      BYJjwxEKQEY2QT6fw+FwACY+/PA6Dx48ObgAJxAcG45UAGdG+nm+GubCqW5cHg+q7MSUj4iF
+      MMGx5UjHAF39w3v7xXz40W8AaPnN3xzlRwgER4qkH1XKtjLouo6maWiahlRI78t7j9mOLslI
+      6v6ZIt1kQ0ID7bWgKUlGly1IWmG/DdmCjoSkHbAhW4thQ/tsSOiSGUk/EJgnyy9sHAjGkk3F
+      MczBgDPJVPTvdRvSCxuHykrFeJhD5+Vi1p19NqSiDbT9wVuSjA4lbMuH/duzobPfyAsbHAwQ
+      lIv36UBV0A9lBXphW9cPjet0XryjW9LGyxKv2+CQbR2pjB/7bZS0+8LiIRt7n3e4/FsRwEs0
+      TTsUMFVMsqUfOl+q7I89r2kakiQdCqR62zZe3uLjYONN7/Vx+b6O6n68VQGUY3ttge1IBjUT
+      J6tZuHL5IhbTXzF/pCtsbe3S1t5c8tdqLsmd+0/pHxqhqaEOk1ze5q5/naWNEGapQCxV4NLV
+      qzgtf91QaWtzi7b2tr+q7O7mFu72NmwGv4+HtplaWKNv6CQ1UoLVuJnh7tLvVSipMAmplrR/
+      jrn1IO3dAwz1GPvhX19kbnkTWZJw1DZy7szwoQjKPT9DQXz19Uw+/IFoRmHkzDhN3tK5QXVd
+      Y2biCZrZQTgYwNPYwdjJAcNZwLnZGXp7u/nhzl1ku4fzF8axlchcB5BJRJmcmkGVLJw4dYpa
+      l93w+jQlz9NHD0kVir2OgZEztDV6S5Y9Nq9Ebofi9DS7CRQG6SbGbjJDS23pt/7XZ54w408U
+      K6auoJq9hgLQlRxZ3QK5OPd/mMXi9HJu7KTh6H99O8iJgXbmNuJc6nOztbXLQHfp3VYiWwt8
+      P7GK1138MtIF2VAAuqby+ad/wFlbTAgV2gzx0b//R0MBLG9scW78HEszz/HnkiSs7YYCMNmd
+      zNx/jK4rfPjB+zx+8hTKCGBjJ8L7H3yABCxNPiWSLVDvKL1WY9EyTM7MkcHFe1f6mJjZpMk7
+      VLKskgiiOJvQo+ucvfI+67PPUXSwGChgdWUZr12nrneUTmeG7UCMnjZf6bIRjdPnzvPoh9vM
+      Pn3AifNX8dhKp3RPBFdxtZ/kXHst6CoPHj6lrXG8ZNljIwCv04zk7WXYIfPk0SonO/oMyzZ2
+      9FDX68EmKWRyeRTFuBGTTFbqfLW0dvbS0tFDPp8vuy7R5HUSLdgZPdHA7OQTekbOGpb11Lfx
+      /vV2XHYzqUy25As1rxyROX/lPXw+H+lUktxgzrDyA3S1NLC0EWRgeIT1lXmczpoy12jj5EAr
+      X359h99/EuHU2QtlLENXSz23vv2WbCZNY0c/PXaLYdmapk4as4s8W1vl1p0Yp8fOG5Y1u+vJ
+      zU9w7twl9HySeB7MZW72ubEzBEIxmtstPJ+a4syFq4ZlfaY0D+9P4aprZ3SonVAkgaep9FPd
+      09TD8sP7fL2gYJJlhk6NGvts7N7bxemuJbS1QgjQsjmi6TwtNY6SZcOhEO4mG99+9w3ehnps
+      nmZ8vtIVRFcLLC/MIRVSuH1N9He3lxVAJpsj4J/igT9A34lRXAZPGYBULETKVM+z+1/hrG1A
+      srqp85X+UtA1doIhUjtrLEUVpHyeK40Nh17SeEk8FmVjI8zKsyA5Wz1XLvWWLggo6QhPplfp
+      GxpCLeQJB0P0thnvEba6vIQu2QkGdrC768ipGo4SLwMBJGNhkjmdvr4+0AssL69Tf3a49CUW
+      MsSiYe7euUPvyBlSoS0URjGSV8C/RSSRYm0zgMcuk8oWcNlKV0mby01zU7GVX5ifQTG30mwg
+      ACWbIJZWyKdjyK463C7jdO7HJhhufXOLmpoaampq8HjcB1/62kdLezsTD++RVmTsFnOJzMuv
+      o1Nb38zZsbPUWFTuPXhKudKpbIHBgT5q6hqpt+bwR4zXMGrqW9mYe0I4WcDltKGVeEXvJZIs
+      45QLTMwu4/Z4/oLP0DV4msHuNhoaGzkzfpGW+jJbpGoqyGZqampxu50lXxV8nXMXr9FUV0tD
+      cztXr18yrPwA0e11FJvnxXfjwVqmrKYWsDi8XLl+jUxojWA0VfZhk8vlOHFmnIuXztNY56aQ
+      N96UY3tzB5u7Zs+PcmO5XCqGr62X+lonJ0+fZn5uzrDssRkEv0y5nk6EiaY12lsayqS+08lm
+      0uwGtlkPJjg/ftZwwKxrCtFYAk9NDTtb6zi9zXg9pVsWgHw6wfT8Mn2Dw1j1HFmshgMuJZ9F
+      xURoa4XlrSiXLl/AWmbgrioFkokEiwtzNHYN0dlcZ1i2UChgsVhYnZskbaplpK+jbCrATDLG
+      +lYAj7eO5sZ6w0EtFCvqxvoaa+t+Ri9coMZRrjO27y/JZPI4HMYD0HAoiMdXx87mGljctLU2
+      Goog6N/EVdeC02oikUjgdnvKPvgAUrEIssOD3WIyvB+6rrG1toJqcdPZ1kQykcDjKf0AOTZd
+      oAc/fIeq6az74wx1N2H31NDgLv3FbCxOsb6bwr8V4OzoMJMzi5w7NVCyrFbI8OzZBJlEmLb+
+      0yRWn3D5+lXDvunE00doZgeTz6dpdRRIuHs4YyCA4PJzgrYuQnMLDI6cZGJymvNjJ0uW1TWV
+      O7dvkc+lcTb2szYzRVPTe9gM/FhbnKO5vZXplTAn+mF2xcpIb+mBvpIOcfveNOZChARuLl26
+      TLPPuNl//OAH6lp7GOjv4fmD+5y+dAWPQddj17/OylawKCgtT1av4eqFEyXLqpkYz57PkI6F
+      6BoZJba+SEtLI0bPhEcP7xfHZQWVzp4+XO5Xs/sHWV6Y5fn8KmoyjMXXwsULl2j0lp4kyaei
+      bAUjmE0xdgObROJZfnWj9Pji2AhABkLhCG63m+BunO4yT1KT2YzH18qJoSEysQBms/EgTpJk
+      VMnC+zduYrGYuR3YMSwL4LDbcLUO0lpj4tYXn9E8atz3tnt8pLe3cDe047FJbGnlH186Mhcv
+      X8Nsd3HvdvDF6lHpst29Pdy/f494LMLaukLPya7SBQFdVbDYnaDEuHD5GsGNZZp9pSspgM1q
+      wb+5jixLFDBhLnOvtVyGlt4hfDYZ9AKb23HjC5QlNNnKBzc/xGKWueMPGZcFTGY7p86cRVJz
+      zM3O4nC6qDWIHO7pH8RmtTAzPcPIhcs0eo1bcUkCj7eRrrbi5hwb65vGZY9LF2gnEMDrq2Vx
+      dgbJ4WO4v8uwiYsGt0lpVlqb6kDXkCS5bHcpvLPF6uYOkiTT2TtAfa3x0zGfTTE/t0Be1ait
+      b6a7o9Wwv6lrKgG/H7evAafNzMbGFl1dnYa29xZ6gEQ0ht3nNRwgRkJB3HX1rM9PEc+bOH1q
+      BLOBH2o2zsyyn7aOdrweF+h62e5SIZ8nXyjg39qitasLh9V4m1RVVVBVDTUTJZS10trgwVwi
+      GwMUW9vFNT/dXZ1YzCY0XS/uJmNANp1gcXGJvKJR19RGV1uzYRdIyWdZmJ8nGo13GZAAAApX
+      SURBVE9Q19LFQE8HRsMAXddJRHeJpXI0NDRit1kMr8/0r//6r/9q6OFb5NZ33+GW8iQsddhz
+      EXSXF6e1dAO1+Ow+Mexsry6yHdjFW1dnODhTM3GeL24zPDRIXa2buelZmtrbDZvl5xPPaOns
+      o7W5kWR4k6Rix+sp3QUKrc+yHlEIby6Tkx3MTj5lYKB0V0zXVO7fucX6pp+NjQ2eP5mm69Qw
+      Rm9KPL5zi9r6WqaWw4x01bC2k6WxrnQ/Nhde49FSBDJhVte3sLtrcNqN+/WPv/+CmRU/y/Oz
+      5BRobG42FFd4e4lPv7xNKrzN1EoQn89Hjbv001dJhbn7bB4tG2d5ZR2L3YXb5TAcAzyfeEZr
+      Vx8tzY1E/WtkJCc1rtJ+L2zs4vX56Opop5AMEErI1Bl0gVK760wuh0gHV5hZ2cBR00CNs7Td
+      Y9MF6mprZieWp2uknoWnKzSXmW2w2Oz42jpp9fSRSUaJxZO47KUHlLLNiUlJ8OTxY9B1nL7G
+      shftq3Uz/fwZJllCw8RYl3Fr4aqpI+cPcO3iZbZWF8BSZvdESaa1o5eOzmILsduxZfj0B+jo
+      7mZ7Y5ve3h52g8u4GkoLq2jaTENTC6OnulALWTYDERq8xrNG59/7Df71FR7l8py/eK6sHw3t
+      A/zuN/XMTj5kuHeUjjIDd0mW8dU3cnr0NKqSZ2MzgI7PUADeGhdTky/vtZlzA8bpzj2mAjNT
+      s5hlGVXTOXN+0LCs2WqnkNkkkVK4evMmOxur0HDMB8EWs0Qio/LNp3+gpauv7DRXe+8Aj57c
+      ZdlkQlVV+keMFzqK2ck0TBYbY+fGmbx/F0XC8EtXlQKyLNPeN4IzG8AfSVLjKL06abbaIRfl
+      9vffo2kag0OlV0hfkoqHeToZY2d9DWtNIzc6OwzLOp0OtiMpopEJktkCZ9qM36qzN/RypeGl
+      Tw6U3FZZPx4+fMiJvnaQdO7cvsfVK8ZhJ9ubGzS2tpDJ6+TWnrPqHKO7pfT9QDbjctpZnZso
+      PrEbWzAeucDGxibe+lbaOnuo97rLTpnuxLLU1Ppo6+iiqb62bFmrswYLebKSzPzcPOfOjBiW
+      PTbrAI2NzTjdNTQ0NnH2/BgOi3ELEAzu0Dt8mgsXLjB6aojQTtCwrJpNYqlt4eL4GWYnHrO9
+      Ey77gk4slefCpctIqQDT88vkyiT2jYcD1HcOceHCBcbHzhAJBQzLoilkVQmimzhaB2l2mkiX
+      WQrYDkUY7m1hbjXE1YunCQWMB5RKYpv/9t//J7dv3+b27dvMLm2UuUII7fiZm1nk4o0P6alz
+      Essaz7/73FYePHiMZqtjfHSY2O6uYVldLRAI7LC6FeGDm+9jKWQps0hPJqdy4sQI0e0lvvn6
+      FtEy745nCzB08iSZ8Cbffv01wVjGsGx8Z43mwXEG2mpxOe1MzCwblj02g2AoDnSeTcwwev5s
+      2aZJVwvMzUwTT+exOlyMDA9hMxKMrjE3M0ffiRFMusr87CL9I0MYySsa3CQteWhrqGFnYwVT
+      bTP1BusGuqayvDDLbjyFyWJnZGQEp82gbdF11pZmieRkvDadhGLh9LBxuEcqFmJydoWe7nbW
+      1rY4NXYWp7W017quk8vlsb/o92czWexl5uqT8SipdJ66xjqWFpYYGBrEVGbQnIgGmZqaBauH
+      sbHT2A3uta6pRKNRFE3C57GytBFmsL/L8Gm9urJMZ3cvsmQc3fmS7Z0IDQ0+LPJfLqspOZ49
+      eUJecnD+3CipZJyamtKRAsemBUjEIkTjSbq6O1iZeEYgYazw7c11OgaGSUWDxMI7rGwYP3mV
+      TIydZI6VyQd8/tW3BOPpss1nKBhkceoxn3z6Z55OzaGWmdrMJsKsbwfJ5fIk4xFW17cNy+pA
+      ja+R9qY6XLX1aNEwqTJ+RMO76Gg8evCASDTETjhpWFbLRrl16ztuf3+XRLbAt99+U8ZycTbK
+      ZJaJRaKQThEp0wIENxe5/3iKbCLE4vo2gWDEsCxqnqnnk0w8ecjXt++x5d85vD/4a6yvrZGJ
+      7fC/f/9HvvnmW2IZYz+8HjuxcIhQKETQv8zsgt+wbD4dIxRLoxSyZAsKd+/cMSx7bMYAjx7c
+      o6WjB4BoOIKry/jONTU1cOeHu+RNbk50NrGbLv/KZSToJ4HER3/7K57cfYCig9UoBieZ4vTY
+      OdLpLFp6h1QiBbWln6bZdAJHbRODvW2kY7ts7yZKliuicf/eD3T1FreUjUTjZbtikViStgY3
+      U7MrfHxjmHAsCS21JcsWMjE8zX1cONHG5MRToqnyaWge3r9HW1dxfWM3HMV4WAsNLV30pBW0
+      rA23vY/uNuONr5VcCt1Rz6m+Gmobmnj8sBh2YvSUzWeTPJ+YYGj8Go7UBrF4Gq/BOsDs9AKS
+      3YrdBGohjmpuN/Qjl45T3z7A6d56JiefkMwad2OPTRdIfzF3nYzHcbrdJV+MeK00+WyGlcUF
+      olkYP3fGcBpP13VURUGXZMwUWNncpadMQFwunaAg23HbLQR3AnjrGrAYzEjpus5uYJPtQIis
+      KnN27DQWg3h2KIZ6SJJEIh7H5XYjybKhH0ouxczCOgP9nSwvrdHVN4DLIGpT13V2Ajs0NjeR
+      TMTJZgs0NRlXVP21dQJd06DsvS6Wj+5soNjr8TqtWCwGz01dJxyJUFdXRywcRJHs1Pk8htf4
+      8uUaSZII+P00tbQYhnAUq6lELpNEtjowy1LJF1+KZTV2dkI0NTeBrrK9HaStraVk2WPTAjy8
+      /SVJ3cbm8hKd/cOcv3gel8E6gH91nsWtXUI7Ibq7WpmaW2V0pKdkWb2Q5ptbd7HbrHT0n2R5
+      eoL27nbD+fdIeJfdWLFzkk9HiWRMDHWXrkyJ0AbPF9aJhYJ09XbzZGKGi2eNQiF0vv3iE2SH
+      l5WlRfqHTnPxyrjhbNTi3DTxlMKjZxlOtDt4MrvO9bHSYwYlHeX+g/v4vF4Wl5c5e+FaWQG8
+      XtmlMgtVAPHwDuvbLyYZ9BDLeQeXxkvPqqj5DPfv3sFd62VxcZFTYxfx+U4YCuD1h1xLa2tZ
+      P1YW51lY2yK96/+LoRCFTJJQKEgoVPR7N5o6/gIYv/oB87OzZBItXLl+2bCCAihKgca2XoYH
+      B6CQZDNiPJ2iaypmq4vL1y+zuTRDoExfGiC8G6apsw+LDLmkg3SZYZKq5PHUt3FqZBCbpDCz
+      btw/lmSJa+/fZH5xhUxbJ5evjBsOxIvlTbR39dDqtXLvu6+QmsvEtDu9fHDtIuv+MN2SmdET
+      /WWv8ceQ3A3gqG+nzi6Dnmdz2/j+mWwOPnjvKkvrAdq7Nc6PGYdj/Fh6+gdA19igQP94+VAI
+      Xc2S1yz0dhZfIFLVn0EoBAC6TigYoq6psezoXNc1srkCDruNXDaDyWIvG8+STiaxu93Iuk46
+      ncbhcv1Vybr+0myDrutkczkcdjuFXAbdZMNqLv9E1XWNUChMQ2NDWR80tUA2r+J02FELeQqa
+      hN1ohukFaiFHNJml3ld6rPDmvOrGlUNTC4SjSRrqDdYLKv54nVgkjL3Gi63MQunhPzMODfn/
+      Abemc8FUCeGTAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='小时活跃分布' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAWjklEQVR4nO3d+XMb95nn8Xd34yAuAiQAgod4iLolSqIsH7Jle5KJZyaT2U0yMzV/zFZt
+      bWX/lK3ard2t2a3aSU1qJ55kNokP2ZIiyrooipd4iCBIkABxH33sDxRJOSYBCDwMqp9Xlcsi
+      +eWXD5v9QTfQD76tWJZlIYRNqd93AUJ8nw41AKZpYprmYf4IIfZFjgDC1iQAwtYkAMLWJADC
+      1iQAwtYkAMLWJADC1iQAwtaaCoBeKbEUX0Y3TCzLIrORJpdZ5+vbd0muxHn4ZAq5/CWOA0cz
+      3/T40WMiHR6+HFsnpGSJDpwl1uljJblOwK0ydO4yKkgIRMtrKgBX37rO8/ExYh1BHoxNkM7k
+      aXv7XVLLC4xXq5y9fG27DcKyLGmHEC2rqQAkl56zYfk5G+tgrjNCX6dKIl2gI9bPleEwD6de
+      cO3sie3xqipPNURraioA+WIJq1IikQ4wen6ITNmiP+ik1NeNLxIjvbyGbsozbNH6lMN8P8DW
+      qY8cAUSrkj1T2JoEQNiaBEDYmgRA2JoEQNiaBEDYmgRA2FpTF8JevXSgKGBZUMpvMLeYIBoN
+      s57Oc+rU4IEVKcRhaeoI8M2drxi78zl3nzzHKOf57//tH3F4PEzOzJFZjROMROXQIo6Fpo4A
+      V95+j9W5pyR0B+MTM3RFQwBkk3HumxY/OzcizXDiWGgqAOVciqW8xsiZTh49TrK6kiCZyuIJ
+      RjnX7WV6KcWZvs7t8dIKIVpVUwGYnZ2hVNCZXfJx7a1r+L0e2t0a4c4g0f4hJmZmONnTKadB
+      ouVJM5ywNdkzha1JAIStSQCErUkAhK1JAIStSQCErUkAhK01dSFsN0a1Qr5Ywu12U6nq+P2+
+      g5paiO+o3P+PoGf3/Loa/RDH4D/UnaepADy6d5uKadDW0Uc6PkelojN6/Sr/919+x7uXT1Fw
+      hLh0VgIgDpGe2/xvL2a5oWmaCsDZkVEKyXmeJsu8/d4Nxr78DBxuHFQYn0/yN391FUua4cT3
+      yDJNdF2vO66pAGjoTC5luP7WNbKJBQInThNsc2Aqbrp8FvFUgd5O7/Z4aYUQB61S5+uKquJw
+      bO7eZmYCY/XWruOaCsDDsbsUdSfT0zPMTY3THgqz5HHg9XkYOHmS+/fH6PrBTXmGLVqCVUxg
+      Jg8wAKPvfbz97/NnTm3/u6+3F4Afn9j8nJz5iEYZK5+jL/xTzTGuq/8ZxeGtOeZ1HdirQEL8
+      Kau8hll4UXOMGryAojo332ZrGUdU2Q4JgDg0ZmYSff4fa45xXf5P4AoeUUXfJQEQr8VI3gaz
+      uufXFU83auDUnl9vNRIA8Vr0hV/WuQB181gFQF6oEbYmARC2JgEQtiYBELbW3D3CNtaZj68y
+      MDRMaWOVbAVioTa+uP2Ay+dPsrhW4tqVcwddqxAHrqkALLxY5kTUy607Y1jVEj1+cHqvUixX
+      WIqvMDJ6Xe4TLI6FpgJw7sIFnn5zhzNDMSanlwn6LVZTeVLxBaqVMhdGkaUR31i1l5GyLGu7
+      C9Nq4O9uGAboOqZZ/yqwYehA/Q7PrZ/dSB1NBWDu2QNy+In5/ChmiZWURd8FL7ORHt67dILb
+      9yf46PoFtppApRv0zWGg1Py6oijbXZiGqtY9C9A0DcXhQFc16kVA0xwoL+d+nW7QWnU0FYBA
+      RwzLVUS3NN5/5yr5KrR7HLw1OoIv1M6QO49pUWdTCfH9ayoA4a5uwq98vNWfNzjoByAY3Fwt
+      Ws58RKuTcxNhaxIAYWsSAGFr0g1qc2ZuDmNjvOYYR/efo2iuI6roaEkAbM4srWAk79Qc44h9
+      DLyZAZBTIGFrEgBha00FwDQM0hsZAArZDdZSGxSzKW7f+SPJlTgPx6ekD0gcC00FoJjP8PvP
+      vgSjzJ2xR8yMP6CiukisrrESjzM4NCCHFnEsNPUk2NcewuNygOrEyK8zV1a44tRILS8wruuc
+      vXxNmuGOicaa0Ax2mtCkGW5btZRB8cd4q09nNpEhFOvnyslOHk0vMXqmb3ucNMO1Ll3VGm5Y
+      gzevGa6pPTObWqMrGiFT1jjdH8bw9nAi6KS/N4Y/2g+lNLo86ItjoMlu0AijHREAwqHA9uev
+      XesAIBKNAdIMJ1qfnJsIW5MACFuTAAhbkwAIW5MACFuTAAhbkwAIWzuwAJRyG0xMPGN9fY3p
+      2XlphhPHQlMXwnLpJJ/+4Q5/99Mf8/zZOBXNy8mBbiamnuOyyvhjwyjU6xoRh8Usp6i19RWt
+      7cDvtXVcNRUAfyiMv82JUc5z55txBgcGqPbFyK0tc9+Cn50bkfsEf48qc/8HzL27ZdTQJRyR
+      G4A0w+2rGc40dIKRHrq8VWYTGdqCYc7G2piJpznd27E9Tprhjla9RjFV2WkUk2a4PTy99xm/
+      +tc/sJhI8vmnv2RxrbD9tWxqDY/HTaaiMdwTJEOQE0EH4Y4gXf3DxOempBlOHAu7HgFW5p8x
+      9nSOnoHTfP6bX1F1R7j5yp3fAx0RPvroIwDCoUvbn/+zjz8EINp9ApBmONH6dj0CBINB3K42
+      5hYWCEe76Q1orOaKR12bEIdu1wBk8gWWph6QWEszt7TENw+f4W9zH3VtQhy6XU+BOjrCvP3x
+      X+P2+jEqaSKxk+RyBbwd/qOuT4hDtWsAHJ52YtEQxapF7OQ1wkHZ8cWbaY9XgSzW0huEXSUS
+      +aMtSIijtGsA1hanmY6naW/3b7+WKsSbaNcAhE+cpr/DxfTsPInlBIYpTQ3izbTnhbCro9fp
+      PjXKcCfcv3ePTKH2tTdDr5LL5ahUKuTzBekDEsfCrgGo5Ne4O/aI2dlZluIrmCho2s4l8Fw6
+      yb/+v88AsCydX//q15QreX75z79mfuoJU4srEgBxLOx6gu9Uq7RHB1CLG6BW6OlsJ18x8b28
+      FOAPhbGqZbAsJsefoGPhdHtwKTpPF9b5m78clWa4FmZaO41i0gy3C0WBqfGH6KUciqJTGDrF
+      xUj/d8bplRzJVI7M+irJVBZDcdLltYin8vR2+rbHSTPc0ZJmuH3eJtUwFNxtTtyaF1STcKyX
+      du/OleBsao1gMMBGSeGDmx/Q29NNu1tjcOAEw8P9TM9M0hUalbebiZa3awBUT5i//ssfkU6t
+      EQmHmXv2gPh6mN6XDXGBjgjvvRfZHj80PAzAjRvvAhDp6gGkGU60vl0DkJy+x9NiN2Zqlr7u
+      MONTS/zw5MhR1ybEods1ANFTl/m3//lPaE4No1ohemIIn1suiIk3z66n6dViFhxtdES7ifUO
+      QfoFK+nCbkOFONZ2fw5glrE0F1OPxrizUaBgqPyHDz856tqEOHS7B8DXzc9/EiWTe59gwEOl
+      WERTLKjzEpgQx80eT4LHeFaK4CrmSC5PUimZ3PjJvyfmbzvq+oQ4VLs+B4gOX2T67u+ZmnqK
+      M9jNyPnzBHyy84s3z+4v7Wh+3n53lIrehlFMMpdYpv3kabwBz54TVUoF1lIZAgEf+UKZaFdk
+      z7FCtIpdjwAb8WniyQLz89PkSwaGZaFXdy5U59JJfvXr32LqZT7/7A/85tNPKVSrfPHVHVYW
+      ZslVTHm2II6FXY8A7d3D3GyPoCubDW6W041L28mKPxTGqVgomosb73/A3S/+gKo5MQoZHs6u
+      8NOfXJFmuBYmzXA79miGU2jzBV9+5NrzmxVFYS0+R/jkBQJuDc0TYLBDY34ly2DXzs3z9ORd
+      rEp673naIrgib9X6fWzNMqpYNZY6BFAcXhRl87grzXD7bIarJ5taQ1UVVtfWePx0Eo8/iNdh
+      EQj46Rkc5tHTx/RFbmyfX5nFZczS6p7zqZYcIWrRc4tU0hM1x3j7PwFFrta/rqZvk/rJJz8C
+      4M//4sfbn+/r7QUg1jsISDOcaH3SsSxsTQIgbE0CIGxNAiBsTQIgbE0CIGxNAiBsTQIgbK2p
+      AOTSSX7/xW2wTB4/GOPuH8fIpFb5L//1fzD55D63xsblPsHiWGj6Nqnl/H2qxQxL60VOdVgs
+      5aHd62L6RZq/+uQH32qGs+qsk/hqA5X4LrOBVhHDMGj0UUea4Xbsq3nEskwUFDQVdN2kWKoS
+      CZVJ5spEAzsLaRlK7c32agOV+C5LqX+g1jQNRW2sUUya4XY0dQqUTSXJ53Nkqw6CbRaLGYve
+      dhWnu41Tw4Pc+vIruU2qOBaabIaL8rd/+3MAwjc+2P78P/z9zwD46dB5QJrhROuTV4GErUkA
+      hK1JAIStSQCErUkAhK1JAIStSQCErUkAhK3ts//A4vn0JLmyxVBfhN/87iuuXznNUtrknWsX
+      DqZCIQ7R/gJgVHg2s0gk6MF09qOq8HwxyQc3P0CxLEzL2myGa2Qqo34zlF2Z9boJYXP1Paux
+      bWhZ1vb2bqRhzTRN2P771O1s3Jm70boNA6uBhr9v11GvjJ06am2//TXDoeJ1wov4CkPnDTbW
+      1nBqUKga+F0awPZqZfU0Os6OGtk0iqI0NvDV8Y1P3vjfR9mZu6Gbpb+cW2lgNVnl5fhGbdVR
+      61v2FQCjWqKoK/RGQ6ytp8HVxqXTJ/jt727x7/7iI9StAqi/MeRewntraOdQFJQGt6GiKNvb
+      22xgh1K/NXe98TtzW68xdyN1KKra1O9o1ah5XwFwtPn54Q8+xLIUNE1hoOfnOBwq3UMmmkLd
+      9wEI8X3b55NgBYfDuf2R27152qNt/k8CIFqenHcIW5MACFuTAAhbkwAIW5MACFuTAAhbkwAI
+      W9v3YjyWaZBIrODzurhz7zGXzg2xmCxy7cq5g6jvjZVbm6XW9XGnJ4jbGz66gmxqfwGwTL6+
+      9SUXRt8h0KaQL5ZYWkowMnodlYYXKvuTKQ0MvVRzjOZoQ1G1pkpuFZapU7NBRNaUORL7CkCl
+      kGYhvkYh929ceOcmqeUFKpUyF0c3O/eaWRrRqOapZBZqjne3D6A6vfspveWZr2wTWRpxa2yL
+      LY3ocLYRDIXoDmkUShXaI728e7GPOw8nuTl6jq2+pddaGtGo/8iuatobv5Si+so2kaURt8a2
+      yH2Ct6guLx+8c4Vs2aLD70K9fAFvR5ATzhyGJc+wRevb98OoP9iJ/+W/T57cvDt8KNQByGms
+      aH3yIC1sTQIgbE0CIGxNAiBsTQIgbE0CIGxNAiBs7QACYFHI5ylmU9y9e4/k6jKPxqflNqni
+      WNh3AEq5df7X//5nHF4v8ZUkq/E4A4P9cmgRx8L+VoYzqkxML9HfvXnlN51Y5Imuc3ZktPlm
+      uAaaokzDeOPvKyzNcLuNbbFmONPUcWoKy4kEyVSWYFcfl4c6eTQT5+rp3p3CpRnutUkz3G5j
+      W6wZTnN6uDgyQjAYpN2t0dcTI9DVQ3ppFd3sldMg0fIO5GG0r78fgOtvbZ4KRaIx4Gia4SqV
+      IlaNw6eiarhcnsMvRBxLx/48olopYujVPb+uOZwSALEnOUsRtiYBELZ27E+BWoVh6BTyuZpj
+      PB4fDqez5hhxtCQAB8Wqf0sgWS2+9cgpkLA1Wx0BDEOnUMjXHOPx+N74i2xix4H9pUv5DIvx
+      VcLhDtKZAoODJw5q6gNjNXCaIicq9rK/Vgi9zBdffkU+m+P9H/wZj59Ocfl0L57oUEM3xmt1
+      hUKhZs+Rpmn4fL4jrEgctH09B1A0Fx/c/JB2vwdNVSmkEnwzHSfW6cd62QxnGEbDzXC6rr9W
+      M5yu6/WfeL46dwP3mDUMc3u8WedS9mvXbe7UXXfsK3M32gzX+Nyv/o6NNcPtzN349q63/V6d
+      u9FmuEZ/x61muHp17OsIoCgKy/NT9J69gt+l4Q6EOdPVxuzyBqd6QjuFH2IzXL37135r7gZo
+      mtrU3EYDTYqq2ngTnzTD7Tb24Jvh9nUEMKtlpp8vEn8+yYvEOh2hdmL9w7yYnUSXd8SIY2B/
+      SyM63Xz8wx9tf9zX2wNAtHvzCbCsDCdanVwHELYmARC2JgEQtiYBELa2zyvBFmuJONkKxEJt
+      fHH7AZfPn2RxrST3CBPHwj5fBi1y7/EUufgU6xWNYrnCUnyFkYtn5NAijoV97afVUh5FdRP0
+      u1hN5UnFF5hdXD72LRDCPvYVAKenHcUssZIq0d3pJRDp4cbIILfvT9RtfxCiFezvQpjDzfvv
+      XCVfhXaPg7dGR/CF2hly5zEt6lw0F+L7t+92aG8gxNYNSwcHN+8WFgyGtleG2xw0gOLs2HMO
+      xRV62TRnYaGiuoI1f6aFiq7rKIqCqjpB2ztqqurYmduy0LTavUZbzVybc9c+QCqK8idz196c
+      35rb5a/dIKW6tpv3LIcPxdtXc27DtMDcnFsJnIEazWWWO7pTtzMMoWu157YUeFk3nW+Dsfd9
+      nC3fyZ25XRHofK/23Gig61juLui80Xgd4fexatZxaqcOdwwiH+46TrHqN8g3bSsA9XakLYZh
+      1N1Bmxl7XOfeCtZhbL/Dnts0zUPZJgddx6EGQIhWd+SvVurlPOPj4+SK9RpawTSqTE9NUqrW
+      7xXfvCaxxJPxCSoNtKKaRpWpZ095kVhrYO5Nq/EFinuvwbXDKPPg/hgPnjxr4B1om49Uaytx
+      NvJ7H9K3rCzNMzY2xpNnMw292pZ4Mc/kzHxDYyvFHBNPx0nnatdhGTozU1MUKwaVwgZPxico
+      VvbuB89nUszOL2FZFvH5adaze89fLReZnJzBtCxWlhYYn5hEN3evfruOqkEulWT86QS50t5/
+      oHwmxezC0stvNllYWDz6APzx9tdEYxG+un2v/mALluZnyZfqB8CyYDmZIsAGj5+v1B1fyq7j
+      DER58qCBOgC9nOO3n/4L2fq5xSxlqLo6OHtqsKG5Z59+w3pJpd3XVndsZ7SHc2dOks/mGniR
+      ocL9R1Nk48/JNfAYcu/rL4n09vPVrVt1RlokFmbJlKrcuvU1fV0Bvrr3aM/RqqYwMT4BWBRS
+      cRZX914+xgKmn01gWiar6RxKJs5sYmPP0cvzs2RLVRIra5zo8jP2cGLPuRUNJp5MbNf/+e17
+      Rx+ATKFIezBIOVd7DR0A1eHE63E3NK+iKFy6dJHlVInhvnDd8d5QDLeeRvPUfsK9ZfLZNEND
+      Aw2NtTQ3VnGdu2N77xSv+ubxU3KJaWZe1D8aOZxO1l7MEh0YbmBmJ24rx7PlNO4GjgE+bxvz
+      8wtk84Wa4xTNic+zGdZiuUqgvZ3Cxl47KXh8PjRFQVHUum8hdbk9uJwOUDUuXTjHetGkLxyo
+      Ucfm/nHqzDAT45PEumN7zu31+dEUBaNaZDmjE2lvO/oA+NvayGezuPwH/F5ay2J+8gmRwQv4
+      XfWfJGXXV3B39FFKrza0rL7mUFldWWE5kag7tlAocfr8JfLrKw3N7fUFuXBxmNnJufqDLZOJ
+      uSQDEX/doWZhHd3fx3unw0wvZ+uOH3n7Q2I+6B863UDVm9rcTvK5HN729oa/pyGWxdT4QwbO
+      X8XtqH+sW1xa5uroZaYnp+qO1ctlFKtKIpFA+8UvfvGLAyi3YbFYhOdzS1y8dIk2V+2XDfVK
+      kfXUBqbioDO4+6PAqxYW5shmNlBdXgK+2gviqorF3PPn9AwMNzR3OBqjIxSku/cEzjr5UjGZ
+      e/6cvqHThAJ+6ryzkkiHn7mlNCOXL+By1HmZ1iijuv10hurvcIqjDaWSo6wFODPYjVqnkEox
+      SzKnc/n86Zo1G9UyyVQKA41LpweZWVjl0qW9a19fWaZYqRIIhkitp9FNg3BnJ+ouP6OQTZPJ
+      F3C4PayvrpDZSOPytm8/0n+7jhKr62kMHPicsJRIcf78OTzu3VffW3tZRyjay8CJXoLBIP8f
+      Fbo5GJogCeoAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='50' name='指标总览' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAAAyCAYAAAAKhtQVAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAADf0lEQVR4nO3cf0iUdwDH8XfjlHmMG8w/0jGhM4drkBUNWwllP65iDGw6Vn/EnP2RVgRF
+      FsLTahHHZiyCiKHZNi7oj9sO3QbKaM1Kxw1O+4GSaZRiWjm3iT6b3TaPbn/cpsZa+UcUj9/P
+      66/neb7P97g/7n3f57k7bkY8Ho8jYqhnnvYTEHmaFIAYTQGI0RSAGE0BiNEUgBhNAYjRFIAY
+      TQGI0RSAOJjN0FBs0v5PBLe8yeaqMPcdBrgV4kC5H7/fzyfnBsYPKwBxMDfDZyvYeiSCDcQ6
+      QgRbBrh4YhelFdU035l0amyUa+fqqKvrZ+bctPHDrif+nEUeGxeZRR9R/lkxa4rnU+iu5SaQ
+      5C1k975Scj2Pmh/TCiBO5yLzXYuNvwUJtoxB6mLKK3eSe/UIm/YFaR38639n2k0HtQLINHD3
+      FwZHE5vzN+2lKNMF/cO0NZyi7Id6fCuzee73LhJXRAM0VvnpBG631msFEKezaTrs57TnZbxJ
+      cLn6JBfuG5/L25aFVbaSdADSWFFmYVkW63N0EyyOFqM7sIea+DYCp05QsgSwa2kIT/0RdAkk
+      jhW9+g3nM/bzeXE6rliE2ksAY1xs64JXp/YYCkAcK2VOISVzEtuj34f42k5s913pZHiKAegS
+      SKaBXkInGxn7dzf6B39OcaZWAHE8u+EoVV1JeL1p9PT0QfdN+sdH2wn5/Xz7oE+B2hSAOJ3d
+      SOXHYV7y7aXSF+GdPX2TBpNIy3qD96wNZPcG6PiuA/ufT4GKUqHrK7cCEAeLdRPYWcO90mo+
+      XZ+DpykyMfb6LhrDB/AkP3jq9S8PcXneDgUgznWnOcKLHwQozki8yn/9eXBiMNnDw34JkbV0
+      NofXLdNNsDhX+vIN+DIm3uJHRoYSG9mZzHrU5JkFlBSkaAWQ6WKUzis3APC4R7h05gxEb9He
+      1s9dINr7I90AtPDhmsUcm7WAvJxsBSBOFqWnNUzvcJzYUDM15wE8LFzxPM3vV1A/NunUlBfI
+      yl1Lfv46Vq3NIcuTDFxQAOJkKXhfW8azX2yn8FBL4nuA1OW8lV+Aq/04Ta2zyctbRL5vNUte
+      Scf9n1f7PGbov0HFZLoJFqMpADGaAhCjKQAxmgIQoykAMZoCEKMpADGaAhCjKQAxmgIQoykA
+      MZoCEKMpADGaAhCjKQAxmgIQoykAMZoCEKMpADGaAhCj/Q1Dr/951TtzKgAAAABJRU5ErkJg
+      gg==
+    </thumbnail>
+    <thumbnail height='192' name='日活跃用户趋势' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='用户价值分层' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='用户转化漏斗' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='电商用户行为看板' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='行为类型分布' width='192'>
+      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
+      B3YUVpXHlmtTAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
